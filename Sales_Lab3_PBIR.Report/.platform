@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Sales_Lab3_PBIR"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "489602dc-3ded-4f39-8fe5-f293c968a780"
+  }
+}

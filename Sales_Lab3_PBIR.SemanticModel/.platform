@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Sales_Lab3_PBIR"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0461da70-a330-4b95-8ced-5d9f24717b69"
+  }
+}
